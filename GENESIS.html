@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genesis Micro Work Agency</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+        }
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        header h1 { font-size: 42px; }
+        header p { font-size: 20px; margin-bottom: 25px; }
+        header button {
+            background: #ffce00;
+            border: none;
+            padding: 15px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 6px;
+        }
+        h2 { text-align: center; margin-bottom: 20px; }
+        ul { list-style: none; padding: 0; }
+        ul li { margin: 8px 0; text-align: center; }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+        .price-table table {
+            width: 100%; border-collapse: collapse;
+        }
+        .price-table th, .price-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        .price-table th {
+            background: #ffce00;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Genesis Micro Work Agency</h1>
+    <p>Small tasks, Quick Help, Affordable price.</p>
+    <button onclick="placeOrder()">INFO</button>
+</header>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Genesis Micro Work Agency helps students, business owners and busy people complete small tasks quickly and affordably. We believe in fast delivery, reliable work and complete customer satisfaction.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Data entry & typing work</li>
+        <li>Assignments & projects support</li>
+        <li>Poster / Logo / Invitation card designing</li>
+        <li>Social media post creation</li>
+        <li>Excel, PowerPoint & Document tasks</li>
+        <li>Online form filling & research work</li>
+    </ul>
+</section>
+
+<section id="how-it-works">
+    <h2>How It Works</h2>
+    <ul>
+        <li>Step 1 – Contact us & explain your task</li>
+        <li>Step 2 – Get a price quote instantly</li>
+        <li>Step 3 – Make payment & work starts</li>
+        <li>Step 4 – Receive final work on time</li>
+    </ul>
+</section>
+
+<section id="price-list" class="price-table">
+    <h2>Price List</h2>
+    <table>
+        <tr><th>Service</th><th>Starting Price</th></tr>
+        <tr><td>Typing / Data Entry</td><td>₹50</td></tr>
+        <tr><td>Photo/Small Video editing</td><td>₹100</td></tr>
+        <tr><td>Assignment / Homework</td><td>₹149</td></tr>
+        <tr><td>PowerPoint Presentation</td><td>₹120</td></tr>
+        <tr><td>Excel / Document Work</td><td>₹70</td></tr>
+	<tr><td>Resume + Cover Letter</td><td>₹30 - ₹70</td></tr>
+	<tr><td>Local Task Assistance</td><td>₹30 - ₹70</td></tr>
+    </table>
+</section>
+
+<section id="why-choose">
+    <h2>Why Choose Genesis</h2>
+    <ul>
+        <li>Fast delivery</li>
+        <li>Affordable prices</li>
+        <li>100% customer satisfaction</li>
+        <li>Trusted & reliable service</li>
+        <li>Free minor revisions</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <ul>
+        <li>📞 WhatsApp: +91 97738 71862</li>
+        <li>📧 Email: genesisagency@gmail.com</li>
+        <li>📍 Location: Delhi, India (Online Service)</li>
+    </ul>
+</section>
+
+<footer>
+    © 2025 Genesis Micro Work Agency — All Rights Reserved
+</footer>
+
+<script>
+    function placeOrder() {
+        window.location.href = "#contact";
+        alert("Scroll down to Contact section to place your order.");
+    }
+</script>
+
+</body>
+</html>
